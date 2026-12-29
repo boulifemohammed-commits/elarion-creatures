@@ -24,3 +24,13 @@
 ## ملاحظات
 - فُحص الشكل والخامات برسم كل نموذج في وضعه الأساسي. لم تُفحص الحركات بعد التقليل، ولم تُختبر داخل اللعبة.
 - ملف preview.webp في كل مجلد هو صورة المصدر قبل التنقية.
+
+## دفعة 2026-12-29 (المجموع 32 نموذجًا، الهدف أكثر من 80)
+- أضيفت كل وحوش Grab3D المناسبة من oosawak/cc0-monsters إلى static/ و rigged/.
+- من ghylansy3-crypto/media (الإصدار models-v1): arabian-horse و snow-leopard (CC0) و african-elephant (CC BY 4.0، يجب ذكر Animal Animator).
+- snow-leopard بقي عند نحو 36 ألف مثلث.
+- لم تُفحص دفعة 2026-12-29 الأخيرة بصريًا بعد. الجدول أعلاه يخص النماذج الستة الأولى.
+
+## المتبقي
+- black maned lion و nile crocodile و siberian tiger (CC BY): أداة التقليل فشلت معها، ولم تُرفع.
+- أداة التنقية في tools/.

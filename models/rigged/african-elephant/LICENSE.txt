@@ -1,0 +1,3 @@
+CC BY 4.0 - credit required: Animal Animator (animalanimator.com).
+License as stated by github.com/ghylansy3-crypto/media (release models-v1).
+Changed for ELARION: fewer triangles, smaller textures.

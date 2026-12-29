@@ -1,0 +1,2 @@
+CC0 1.0 - Grab3D (grab3d.com). AI-assisted.
+Obtained from github.com/ghylansy3-crypto/media (release models-v1). Simplified for ELARION.
