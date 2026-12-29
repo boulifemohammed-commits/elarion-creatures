@@ -14,3 +14,13 @@
 | oosawak/cc0-monsters | أُخذت منه 6 نماذج (انظر models/README.md) |
 | mint.gg | الصفحة تقول CC0 و GLB؛ لم تذكر الجزء المقروء وجود هياكل عظمية للكائنات؛ الأساليب مختلطة. لم يُنزَّل منها شيء |
 | polyyai.itch.io/3d-dragons-wyverns | تنانين بهياكل وحركات، النسخ المتحركة مدفوعة (6.70$ على الأقل) وتمنع مشاركة الملفات وحدها، فلا تُرفع لمستودع عام |
+
+## روابط إضافية (2026-12-29)
+
+| المصدر | النتيجة |
+|---|---|
+| Mesh2Motion/mesh2motion-assets | ملف LICENSE هو CC0 (وفيه مجلد فرعي CC-SA يجب تجنبه). ملفات Blender لحيوانات وهياكل عظمية (غزال، ثعلب، تنين، نسر..). مفيدة لإضافة العظام لاحقًا، وتحتاج Blender |
+| Vuena/free-game-assets-mega-starter-cc0 | قطة وبومة وثعلب بهياكل وحركات، بأسلوب كرتوني طفولي. لم تُضف |
+| sirrobzeroone/Animal_Models | حيوانات بسيطة بصيغة b3d وBlender. لم تُضف |
+| Ariescar/gobkit-free-assets | CC0، low-poly. لم تُضف |
+| quaternius.com (Farm Animals) | CC0، حيوانات مزرعة متحركة بصيغ FBX وOBJ وBlend. لم تُضف |
